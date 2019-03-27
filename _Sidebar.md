@@ -25,10 +25,23 @@
  <summary>Components</summary>
  <ul>
   <details><summary>Student</summary>
+   <ul>
+    <details><summary>AccueiChat</summary>
+    </details>
+    <details><summary>Aide</summary>
+    </details>
+    <details><summary>Contrat</summary>
+    </details>
+    <details><summary>Footer.js</summary>
+    </details>
+    <details><summary>Onglets.js</summary>
+    </details>
+    <details><summary>Portail.js</summary>
+    </details>
+   </ul>
   </details>
   <details><summary>Teacher</summary>
   </details>
-  <details><summary>IE</summary>
-  </details>
+  <details><summary>IE</summary></details>
  </ul>
 </details>
