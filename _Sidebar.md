@@ -2,19 +2,16 @@
 <details>
  <summary>Components</summary>
  <ul>
-  <details><summary>Student</summary>
+  <li><details><summary>Student</summary>
    <ul>
-    <li><details><summary>AccueilChat</summary></li>
-    </details>
-    <details><summary>Aide</summary>
-    </details>
-    <details><summary>Contrat</summary>
-    </details>
-    <details><summary>Footer.js</summary></details>
-    <details><summary>Onglets.js</summary></details>
-    <details><summary>Portail.js</summary></details>
+    <li><details><summary>AccueilChat</summary></details></li>
+    <li><details><summary>Aide</summary></details></li>
+    <li><details><summary>Contrat</summary></details></li>
+    <li><details><summary>Footer.js</summary></details></li>
+    <li><details><summary>Onglets.js</summary></details></li>
+    <li><details><summary>Portail.js</summary></details></li>
    </ul>
-  </details>
+  </details></li>
   <details><summary>Teacher</summary>
   </details>
   <details><summary>IE</summary></details>
