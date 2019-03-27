@@ -5,8 +5,7 @@
    <details><summary>AccueilChat</summary></details>
    <details><summary>Aide</summary></details>
    <details><summary>Contrat</summary></details>
-   <details open="False"><summary>Contrat</summary></details>
-   <a href ="https://github.com/MariusHull/FDR/wiki/YO">Footer.js</a>
+   <a href ="https://github.com/MariusHull/FDR/wiki/YO">Footer.js</a><br/>
    Onglets.js<br/>
    Portail.js<br/>
   </details>
