@@ -3,7 +3,7 @@
 * [Front](https://github.com/QuentinBlampey/facteur-de-reussite/wiki/Front-structure)
   * [Components]()
   * [Student]()
-    * [AccueiChat]()
+    * [AccueilChat]()
     * [Aide]()
     * [Contrat]()
     * [Footer.js]()
@@ -26,13 +26,13 @@
  <ul>
   <details><summary>Student</summary>
    <ul>
-    <details><summary>AccueiChat</summary>
+    <details><summary>AccueilChat</summary>
     </details>
     <details><summary>Aide</summary>
     </details>
     <details><summary>Contrat</summary>
     </details>
-    <details><summary>Footer.js</summary>
+    <details disabled><summary>Footer.js</summary>
     </details>
     <details><summary>Onglets.js</summary>
     </details>
