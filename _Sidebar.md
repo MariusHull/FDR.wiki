@@ -1,4 +1,4 @@
-<front>
+<summary>Want to ruin the surprise?</summary>
 ###Front
 * [Front](https://github.com/QuentinBlampey/facteur-de-reussite/wiki/Front-structure)
   < * [Components]() >
