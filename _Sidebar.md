@@ -4,9 +4,9 @@
  <ul>
   <li><details><summary>Student</summary>
    <ul>
-    <li><details><summary>AccueilChat</summary></details></li>
-    <li><details><summary>Aide</summary></details></li>
-    <li><details><summary>Contrat</summary></details></li>
+   <details><summary>AccueilChat</summary></details>
+    <details><summary>Aide</summary></details>
+    <details><summary>Contrat</summary></details>
     <li>Footer.js</li>
     <li>Onglets.js</li>
     <li>Portail.js</li>
