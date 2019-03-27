@@ -25,7 +25,7 @@
  <summary>Components</summary>
  <ul>
   <details><summary>Student</summary>
-   <ul>
+  <ul>
     <details><summary>AccueilChat</summary>
     </details>
     <details><summary>Aide</summary>
