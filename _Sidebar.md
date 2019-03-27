@@ -1,6 +1,6 @@
 ###Front
 * [Front](https://github.com/QuentinBlampey/facteur-de-reussite/wiki/Front-structure)
-  * < [Components]() >
+  < * [Components]() >
     * [Student]()
       * [AccueiChat]()
       * [Aide]()
