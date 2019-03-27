@@ -5,14 +5,13 @@
   <li><details><summary>Student</summary>
    CC<br/>
    CC<br/>
-   <p>&nbsp;&nbsp;&nbsp;&nbsp;<details><summary>AccueilChat</summary></details></p>
-   <p>&nbsp;&nbsp;&nbsp;&nbsp;<details><summary>Aide</summary></details></p>
-   <p>&nbsp;&nbsp;&nbsp;&nbsp;<details><summary>Contrat</summary></details></p>
-   <div>&nbsp;&nbsp;&nbsp;&nbsp;<details open="False"><summary>Contrat</summary></details></p>
-   <div>&nbsp;&nbsp;&nbsp;&nbsp;<a href ="https://github.com/MariusHull/FDR/wiki/YO">Footer.js</a></div>
-   <div>&nbsp;&nbsp;&nbsp;&nbsp;Onglets.js</div>
-   <div>&nbsp;&nbsp;&nbsp;&nbsp;Portail.js</div>
-   CC
+   <details><summary>AccueilChat</summary></details><br/>
+   <details><summary>Aide</summary></details><br/>
+   <details><summary>Contrat</summary></details><br/>
+   <details open="False"><summary>Contrat</summary></details><br/>
+   <a href ="https://github.com/MariusHull/FDR/wiki/YO">Footer.js</a><br/>
+   Onglets.js<br/>
+   Portail.js<br/>
    <ul>
    <li><details><summary>AccueilChat</summary></details></li>
    <li><details><summary>Aide</summary></details></li>
