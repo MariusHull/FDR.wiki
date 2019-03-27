@@ -23,15 +23,12 @@
 
 <details>
 <summary>Heading</summary>
-<ul style="list-style-type:none">
-<li>
+<ul>
 <details><summary>CLICK ME1</summary>
 <ul>
 <li> nested list 1</li>
 <li> nested list 2</li>
 </ul>
 </details>
-</li>
-<li> markdown list 2</li>
 </ul>
 </details>
