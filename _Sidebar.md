@@ -22,13 +22,13 @@
 </details>
 
 <details>
-<summary>Heading</summary>
-<ul>
-<details><summary>CLICK ME1</summary>
-<ul>
-<li> nested list 1</li>
-<li> nested list 2</li>
-</ul>
-</details>
-</ul>
+ <summary>Heading</summary>
+ <ul>
+  <details><summary>CLICK ME1</summary>
+  <ul>
+   <li> nested list 1</li>
+   <li> nested list 2</li>
+  </ul>
+  </details>
+ </ul>
 </details>
