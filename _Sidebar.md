@@ -25,16 +25,10 @@
  <summary>Components</summary>
  <ul>
   <details><summary>Student</summary>
-  <ul>
-   <li> nested list 1</li>
-   <li> nested list 2</li>
-  </ul>
   </details>
   <details><summary>Teacher</summary>
-  <ul>
-   <li> nested list 1</li>
-   <li> nested list 2</li>
-  </ul>
+  </details>
+  <details><summary>IE</summary>
   </details>
  </ul>
 </details>
