@@ -25,19 +25,16 @@
  <summary>Components</summary>
  <ul>
   <details><summary>Student</summary>
-  <ul>
+   <ul>
     <details><summary>AccueilChat</summary>
     </details>
     <details><summary>Aide</summary>
     </details>
     <details><summary>Contrat</summary>
     </details>
-    <details disabled><summary>Footer.js</summary>
-    </details>
-    <details><summary>Onglets.js</summary>
-    </details>
-    <details><summary>Portail.js</summary>
-    </details>
+    <details><summary>Footer.js</summary></details>
+    <details><summary>Onglets.js</summary></details>
+    <details><summary>Portail.js</summary></details>
    </ul>
   </details>
   <details><summary>Teacher</summary>
