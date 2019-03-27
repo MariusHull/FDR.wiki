@@ -20,3 +20,15 @@
   <details><summary>CLICK ME2</summary>Hey1</details>
   <details><summary>CLICK ME3</summary>Hey2</details>
 </details>
+
+<details>
+<summary>Heading</summary>
+<ul>
+<li> markdown list 1</li>
+<ul>
+<li> nested list 1</li>
+<li> nested list 2</li>
+</ul>
+<li> markdown list 2</li>
+</ul>
+</details>
