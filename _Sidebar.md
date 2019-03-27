@@ -17,6 +17,6 @@
 * [Data organization]()
 
 <details><summary>CLICK ME1</summary>
-<details><summary>CLICK ME2</summary>  Hey1</details>
-<details><summary>CLICK ME3</summary>  Hey2</details>
+<details><summary>CLICK ME2</summary>* Hey1</details>
+<details><summary>CLICK ME3</summary>* Hey2</details>
 </details>
