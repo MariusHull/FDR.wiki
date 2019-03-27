@@ -3,7 +3,7 @@
  <summary>Components</summary>
  <ul>
   <li><details><summary>Student</summary>
-   <div>&nbsp;&nbsp;&nbsp;CC</div>
+   <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CC</div>
    CC
    <ul>
    <li><details><summary>AccueilChat</summary></details></li>
