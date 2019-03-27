@@ -7,7 +7,7 @@
    <details><summary>AccueilChat</summary></details>
    <details><summary>Aide</summary></details>
    <details><summary>Contrat</summary></details>
-   <li>Footer.js</li>
+   <li>[Footer.js](https://www.google.com/search?ei=vH2bXOOaNd-HjLsPkPOHkAI&q=use+html+wiki+github&oq=use+html+wiki+gith&gs_l=psy-ab.1.0.33i22i29i30l2.121601.127496..130512...0.0..0.160.595.4j2......0....1..gws-wiz.......0i71j0i7i30j0i5i30j0i8i30j0i22i30.5ML_Bj-FOsc)</li>
    <li>Onglets.js</li>
    <li>Portail.js</li>
    </ul>
