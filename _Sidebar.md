@@ -3,7 +3,7 @@ Hey
 </details>
 ###Front
 * [Front](https://github.com/QuentinBlampey/facteur-de-reussite/wiki/Front-structure)
-  * <details><summary>CLICK ME</summary>
+<details><summary>  * CLICK ME</summary>
     Hey
     </details>
     * [Components]()
