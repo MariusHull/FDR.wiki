@@ -1,4 +1,14 @@
-<summary>Want to ruin the surprise?</summary>
+<details><summary>CLICK ME</summary>
+<p>
+
+#### yes, even hidden code blocks!
+
+```python
+print("hello world!")
+```
+
+</p>
+</details>
 ###Front
 * [Front](https://github.com/QuentinBlampey/facteur-de-reussite/wiki/Front-structure)
   < * [Components]() >
