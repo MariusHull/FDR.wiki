@@ -9,7 +9,6 @@
    <a href ="https://github.com/MariusHull/FDR/wiki/YO">Footer.js</a>
    Onglets.js<br/>
    Portail.js<br/>
-  <details><summary>Teacher</summary>
-  </details>
+  <details><summary>Teacher</summary></details>
   <details><summary>IE</summary></details>
 </details>
