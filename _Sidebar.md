@@ -22,9 +22,15 @@
 </details>
 
 <details>
- <summary>Heading</summary>
+ <summary>Components</summary>
  <ul>
-  <details><summary>CLICK ME1</summary>
+  <details><summary>Student</summary>
+  <ul>
+   <li> nested list 1</li>
+   <li> nested list 2</li>
+  </ul>
+  </details>
+  <details><summary>Teacher</summary>
   <ul>
    <li> nested list 1</li>
    <li> nested list 2</li>
