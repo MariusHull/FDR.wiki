@@ -3,6 +3,7 @@
  <summary>Components</summary>
  <ul>
   <li><details><summary>Student</summary>
+   &nbsp;CC
    <ul>
    <li><details><summary>AccueilChat</summary></details></li>
    <li><details><summary>Aide</summary></details></li>
