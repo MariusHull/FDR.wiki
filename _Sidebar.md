@@ -23,7 +23,7 @@
 
 <details>
 <summary>Heading</summary>
-<ul>
+<ul style="list-style-type:none">
 <li>
 <details><summary>CLICK ME1</summary>
 <ul>
