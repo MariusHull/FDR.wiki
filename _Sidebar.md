@@ -16,6 +16,4 @@
 * [Methods implemented in the back]()
 * [Data organization]()
 
-* [<details><summary>CLICK ME</summary>
-Hey
-</details>]
+* <details><summary>CLICK ME</summary>Hey</details>
