@@ -4,7 +4,7 @@
  <ul>
   <details><summary>Student</summary>
    <ul>
-    <details><summary>AccueilChat</summary>
+    <li><details><summary>AccueilChat</summary></li>
     </details>
     <details><summary>Aide</summary>
     </details>
