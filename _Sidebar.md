@@ -1,6 +1,4 @@
-<details><summary>CLICK ME</summary>
-Hey
-</details>
+
 ###Front
 * [Front](https://github.com/QuentinBlampey/facteur-de-reussite/wiki/Front-structure)
   * [Components]()
