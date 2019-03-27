@@ -1,6 +1,6 @@
 ### Front
-<details>
- <summary>Components</summary>
+<details><summary>Components</summary>
+ <ul>
   <details><summary>Student</summary>
    <ul>
    <details><summary>AccueilChat</summary></details>
@@ -13,4 +13,5 @@
   </details>
   <details><summary>Teacher</summary></details>
   <details><summary>IE</summary></details>
+ </ul>
 </details>
