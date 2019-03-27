@@ -1,7 +1,7 @@
 ### Front
 <details>
  <summary>Components</summary>
-  <details><summary>Student</summary>
+  &nbsp;&nbsp;&nbsp;<details><summary>Student</summary>
    <details><summary>AccueilChat</summary></details>
    <details><summary>Aide</summary></details>
    <details><summary>Contrat</summary></details>
